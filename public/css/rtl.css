@@ -1,0 +1,96 @@
+html[dir="rtl"] {
+    direction: rtl;
+}
+
+body.rtl,
+body.locale-ar {
+    text-align: right;
+}
+
+.language-switcher {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.language-switcher a {
+    color: inherit;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.language-switcher a.active {
+    text-decoration: underline;
+}
+
+.auth-language-switcher {
+    position: absolute;
+    top: 16px;
+    right: 24px;
+    z-index: 20;
+}
+
+html[dir="rtl"] .auth-language-switcher {
+    right: auto;
+    left: 24px;
+}
+
+html[dir="rtl"] .ml-auto {
+    margin-left: 0 !important;
+    margin-right: auto !important;
+}
+
+html[dir="rtl"] .mr-auto {
+    margin-right: 0 !important;
+    margin-left: auto !important;
+}
+
+html[dir="rtl"] .ml-1,
+html[dir="rtl"] .ml-2,
+html[dir="rtl"] .ml-3,
+html[dir="rtl"] .ml-4,
+html[dir="rtl"] .ml-5 {
+    margin-left: 0 !important;
+}
+
+html[dir="rtl"] .mr-1,
+html[dir="rtl"] .mr-2,
+html[dir="rtl"] .mr-3,
+html[dir="rtl"] .mr-4,
+html[dir="rtl"] .mr-5 {
+    margin-right: 0 !important;
+}
+
+html[dir="rtl"] .dropdown-menu-right {
+    right: auto;
+    left: 0;
+}
+
+html[dir="rtl"] .navbar-nav,
+html[dir="rtl"] .input-group,
+html[dir="rtl"] .modal-footer,
+html[dir="rtl"] .d-flex {
+    direction: rtl;
+}
+
+html[dir="rtl"] .sidebar .nav-item .nav-link,
+html[dir="rtl"] .dropdown-item,
+html[dir="rtl"] .form-control,
+html[dir="rtl"] textarea,
+html[dir="rtl"] input {
+    text-align: right;
+}
+
+html[dir="rtl"] .sidebar .nav-item .nav-link i {
+    margin-left: .5rem;
+    margin-right: 0;
+}
+
+html[dir="rtl"] .toast-top-right {
+    left: 12px;
+    right: auto;
+}
+
+html[dir="rtl"] .close {
+    float: left;
+}
